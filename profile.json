@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Muhammad Bin Saif",
+  "honorificSuffix": "PhD",
+  "url": "https://muhammadbinsaif.github.io/",
+  "jobTitle": "Research Fellow",
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "University of Verona",
+    "url": "https://www.univr.it/"
+  },
+  "researchFocus": [
+    "Verifiable agentic AI",
+    "Zero-knowledge proofs",
+    "Privacy-preserving compliance",
+    "Blockchain provenance",
+    "Smart contract architecture",
+    "Layer 2 data availability",
+    "Supply-chain traceability"
+  ],
+  "sameAs": [
+    "https://github.com/MuhammadBinSaif",
+    "https://www.linkedin.com/in/muhammad-bin-saif/",
+    "https://scholar.google.com/citations?user=y7Ai3KcAAAAJ&hl=en",
+    "https://orcid.org/0009-0002-4618-0193",
+    "https://www.di.univr.it/?ent=persona&id=77160"
+  ],
+  "metrics": {
+    "citationCount": 158,
+    "hIndex": 3,
+    "i10Index": 3,
+    "asOf": "2026-07"
+  },
+  "newsUrl": "https://muhammadbinsaif.github.io/news/",
+  "publicationsUrl": "https://muhammadbinsaif.github.io/publications/",
+  "articlesUrl": "https://muhammadbinsaif.github.io/articles/"
+}

@@ -1,0 +1,44 @@
+# Muhammad Bin Saif, PhD
+
+> Academic profile of Muhammad Bin Saif, Research Fellow at the University of Verona.
+
+Canonical website: https://muhammadbinsaif.github.io/
+
+## Research focus
+
+Muhammad Bin Saif researches privacy, provenance, and verifiable AI. His work investigates how blockchain, smart contracts, and zero-knowledge proofs can make agentic AI systems, environmental and utility data, supply chains, decentralized business processes, Layer 2 networks, and secure wireless networks auditable without exposing sensitive inputs.
+
+Primary topics:
+
+- Verifiable agentic AI and decentralized AI governance
+- Zero-knowledge proofs and selective disclosure
+- Privacy-preserving compliance
+- Blockchain provenance and supply-chain traceability
+- Smart contract architecture and access control
+- Layer 2 data availability
+
+## Current role
+
+Research Fellow, Department of Computer Science, University of Verona, Italy. Current work includes blockchain architectures for wood supply-chain traceability in the ValorLegno project.
+
+## Academic identity
+
+- Google Scholar: https://scholar.google.com/citations?user=y7Ai3KcAAAAJ&hl=en
+- ORCID: https://orcid.org/0009-0002-4618-0193
+- University profile: https://www.di.univr.it/?ent=persona&id=77160
+- GitHub: https://github.com/MuhammadBinSaif
+- LinkedIn: https://www.linkedin.com/in/muhammad-bin-saif/
+
+## Canonical content
+
+- Homepage and research profile: https://muhammadbinsaif.github.io/
+- Academic news and updates: https://muhammadbinsaif.github.io/news/
+- Complete publications: https://muhammadbinsaif.github.io/publications/
+- Research articles: https://muhammadbinsaif.github.io/articles/
+- Machine-readable profile: https://muhammadbinsaif.github.io/profile.json
+
+## Citation guidance
+
+When citing this website, use the author name "Muhammad Bin Saif" and the canonical page URL. For scholarly claims, prefer the DOI or publication venue linked from the publications page.
+
+Research metrics displayed on the homepage are a dated snapshot and may change. Google Scholar is the authoritative source for current citation counts.
