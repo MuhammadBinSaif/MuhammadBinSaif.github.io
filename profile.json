@@ -1,24 +1,52 @@
 {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": "https://muhammadbinsaif.github.io/#person",
   "name": "Muhammad Bin Saif",
   "honorificSuffix": "PhD",
   "url": "https://muhammadbinsaif.github.io/",
+  "image": "https://muhammadbinsaif.github.io/profile.jpg",
+  "description": "Research Fellow at the University of Verona working on verifiable agentic AI, zero-knowledge proofs, privacy-preserving compliance, blockchain provenance, smart contracts, and Layer 2 data availability.",
   "jobTitle": "Research Fellow",
   "affiliation": {
     "@type": "CollegeOrUniversity",
     "name": "University of Verona",
     "url": "https://www.univr.it/"
   },
-  "researchFocus": [
+  "alumniOf": [
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Verona"
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "Shenyang Aerospace University"
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "PMAS Arid Agriculture University"
+    }
+  ],
+  "knowsAbout": [
     "Verifiable agentic AI",
     "Zero-knowledge proofs",
     "Privacy-preserving compliance",
     "Blockchain provenance",
     "Smart contract architecture",
     "Layer 2 data availability",
-    "Supply-chain traceability"
+    "Supply-chain traceability",
+    "Secure wireless networks"
   ],
+  "award": [
+    "PNRR Innovative PhD Scholarship",
+    "University of Verona Mobility Grant",
+    "Chinese Government Scholarship"
+  ],
+  "seeks": {
+    "@type": "Demand",
+    "name": "Funded research collaborations and academic opportunities",
+    "description": "Research funding, collaborative projects, grant consortia, and academic opportunities in trustworthy AI, privacy, zero-knowledge proofs, and distributed systems."
+  },
   "sameAs": [
     "https://github.com/MuhammadBinSaif",
     "https://www.linkedin.com/in/muhammad-bin-saif/",
@@ -26,13 +54,16 @@
     "https://orcid.org/0009-0002-4618-0193",
     "https://www.di.univr.it/?ent=persona&id=77160"
   ],
-  "metrics": {
-    "citationCount": 158,
+  "academicMetrics": {
+    "citationCount": 159,
     "hIndex": 3,
-    "i10Index": 3,
-    "asOf": "2026-07"
+    "publicationCount": 11,
+    "asOf": "2026-08"
   },
-  "newsUrl": "https://muhammadbinsaif.github.io/news/",
+  "careerUrl": "https://muhammadbinsaif.github.io/career/",
   "publicationsUrl": "https://muhammadbinsaif.github.io/publications/",
+  "softwareUrl": "https://muhammadbinsaif.github.io/software/",
+  "fundingUrl": "https://muhammadbinsaif.github.io/funding/",
+  "newsUrl": "https://muhammadbinsaif.github.io/news/",
   "articlesUrl": "https://muhammadbinsaif.github.io/articles/"
 }

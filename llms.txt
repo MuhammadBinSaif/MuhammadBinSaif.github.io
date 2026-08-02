@@ -1,25 +1,18 @@
 # Muhammad Bin Saif, PhD
 
-> Academic profile of Muhammad Bin Saif, Research Fellow at the University of Verona.
+> Academic profile of Muhammad Bin Saif, Research Fellow at the University of Verona, Italy.
 
 Canonical website: https://muhammadbinsaif.github.io/
 
-## Research focus
+## Primary research focus
 
-Muhammad Bin Saif researches privacy, provenance, and verifiable AI. His work investigates how blockchain, smart contracts, and zero-knowledge proofs can make agentic AI systems, environmental and utility data, supply chains, decentralized business processes, Layer 2 networks, and secure wireless networks auditable without exposing sensitive inputs.
+Muhammad Bin Saif researches verifiable agentic AI, zero-knowledge proofs, privacy-preserving compliance, blockchain provenance, smart contract architecture, and Layer 2 data availability. His work develops auditable distributed systems that preserve sensitive inputs and support real-world governance across AI agents, environmental data, utilities, supply chains, and secure off-chain execution.
 
-Primary topics:
+## Current role and opportunities
 
-- Verifiable agentic AI and decentralized AI governance
-- Zero-knowledge proofs and selective disclosure
-- Privacy-preserving compliance
-- Blockchain provenance and supply-chain traceability
-- Smart contract architecture and access control
-- Layer 2 data availability
+Research Fellow, Department of Computer Science, University of Verona. Current research includes blockchain architectures for wood supply-chain traceability in the ValorLegno project.
 
-## Current role
-
-Research Fellow, Department of Computer Science, University of Verona, Italy. Current work includes blockchain architectures for wood supply-chain traceability in the ValorLegno project.
+Open to funded research collaborations, grant consortia, research fellowships, visiting opportunities, and academic appointments related to trustworthy AI, privacy, zero-knowledge proofs, and distributed systems.
 
 ## Academic identity
 
@@ -29,16 +22,18 @@ Research Fellow, Department of Computer Science, University of Verona, Italy. Cu
 - GitHub: https://github.com/MuhammadBinSaif
 - LinkedIn: https://www.linkedin.com/in/muhammad-bin-saif/
 
-## Canonical content
+## Canonical pages
 
-- Homepage and research profile: https://muhammadbinsaif.github.io/
-- Academic news and updates: https://muhammadbinsaif.github.io/news/
-- Complete publications: https://muhammadbinsaif.github.io/publications/
+- Research profile: https://muhammadbinsaif.github.io/
+- Career: https://muhammadbinsaif.github.io/career/
+- Publications: https://muhammadbinsaif.github.io/publications/
+- Research software: https://muhammadbinsaif.github.io/software/
+- Funding and technical profile: https://muhammadbinsaif.github.io/funding/
+- Academic news: https://muhammadbinsaif.github.io/news/
 - Research articles: https://muhammadbinsaif.github.io/articles/
-- Machine-readable profile: https://muhammadbinsaif.github.io/profile.json
+- Expanded machine-readable context: https://muhammadbinsaif.github.io/llms-full.txt
+- Structured profile: https://muhammadbinsaif.github.io/profile.json
 
 ## Citation guidance
 
-When citing this website, use the author name "Muhammad Bin Saif" and the canonical page URL. For scholarly claims, prefer the DOI or publication venue linked from the publications page.
-
-Research metrics displayed on the homepage are a dated snapshot and may change. Google Scholar is the authoritative source for current citation counts.
+When citing this website, use the author name "Muhammad Bin Saif" and the canonical page URL. For scholarly claims, prefer the DOI or venue linked from the publications page. Google Scholar is the authoritative source for current citation metrics.

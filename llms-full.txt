@@ -1,0 +1,70 @@
+# Muhammad Bin Saif, PhD: Expanded Academic Context
+
+Canonical profile: https://muhammadbinsaif.github.io/
+
+## Identity
+
+Muhammad Bin Saif is a Research Fellow in the Department of Computer Science at the University of Verona, Italy. He completed an Industrial PhD in Computer Science at the University of Verona in collaboration with Ambercom Srl. He previously completed a Master of Engineering at Shenyang Aerospace University and a BSc in Computer Science at PMAS Arid Agriculture University.
+
+## Research agenda
+
+The research agenda connects zero-knowledge proofs, hierarchical smart contracts, Layer 2 data availability, and blockchain provenance. Its emerging direction is privacy-preserving governance for agentic AI and multi-agent systems, including mathematical verification of policy compliance without exposing sensitive inputs or modifying agent logic.
+
+Application domains include environmental and utility data governance, decentralized supply-chain provenance, enforceable business processes, secure off-chain execution, and wireless networks.
+
+## Research themes
+
+- Verifiable agentic AI and decentralized AI governance
+- Zero-knowledge proofs, selective disclosure, Groth16, and RISC0 zkVM
+- Privacy-preserving compliance and GDPR-aware auditability
+- Blockchain provenance and supply-chain traceability
+- Hierarchical, modular, and upgradeable smart contract architecture
+- Layer 2 rollups, EIP-4844, shared blobs, and data availability
+- Secure routing and blockchain consensus for wireless networks
+
+## Publications
+
+Journal records are numbered chronologically:
+
+- J.1, 2021: A Novel Improved Artificial Bee Colony and Blockchain-Based Secure Clustering Routing Scheme for FANET. China Communications 18(7), 103-116. DOI: https://doi.org/10.23919/JCC.2021.07.009
+- J.2, 2024: Efficient and Secure Distributed Data Storage and Retrieval Using Interplanetary File System and Blockchain. Future Internet 16(3), 98. DOI: https://doi.org/10.3390/fi16030098
+- J.3, 2024: A Survey on Data Availability in Layer 2 Blockchain Rollups: Open Challenges and Future Improvements. Future Internet 16(9), 315. DOI: https://doi.org/10.3390/fi16090315
+- J.4, 2025: Blockchain and Zero Knowledge Proof-Based Digital Certificate Validation and Verification. Under review at Blockchain: Research and Applications.
+- J.5, 2026: A Smart Contract Architecture Using Hierarchical Factory Pattern and Multirole Access Control. Journal of Network and Systems Management 34, 84. DOI: https://doi.org/10.1007/s10922-026-10065-2
+
+Conference and workshop records are numbered chronologically:
+
+- C.1, 2024: Blockchain-Based Multirole Authentication and Authorization in Smart Contracts with a Hierarchical Factory Pattern. BCCA 2024. DOI: https://doi.org/10.1109/BCCA62388.2024.10844391
+- C.2, 2025: Adaptive Multi-Factor Scoring in Shared Blob for Improving Data Availability in Layer 2 Blockchains. IEEE ICBC 2025. DOI: https://doi.org/10.1109/ICBC64466.2025.11114451
+- C.3, 2025: Blockchain-Based Data Immutability and Traceability in the Era of GDPR. BCCA 2025. DOI: https://doi.org/10.1109/BCCA66705.2025.11229677
+- C.4, 2026: Managing Renegotiability in Blockchain-Based Enforceable Business Processes. Presented at BCRA 2026.
+- C.5, 2026: Decentralized Governance of Agentic AI Systems with Zero-Knowledge and Blockchain. Presented at the Blockchain for AI Systems Workshop at BCRA 2026.
+- C.6, 2026: Enabling Spatio-Temporal Operations on Blockchain for Wood Supply Chain Traceability. Accepted at BCCA 2026.
+
+## Funding and awards
+
+- PNRR Innovative PhD Scholarship, funded by NextGenerationEU
+- University of Verona Mobility Grant for research at Universidad Complutense de Madrid
+- Chinese Government Scholarship for Master of Engineering studies
+
+## Funding and collaboration interests
+
+Priority opportunities include funded research projects, grant consortia, fellowships, visiting positions, and academic appointments involving trustworthy AI, verifiable agent governance, privacy-enhancing technologies, zero-knowledge proofs, blockchain provenance, smart contracts, and Layer 2 systems.
+
+## Current academic indicators
+
+- Citations: 159
+- h-index: 3
+- Publication records: 11
+- Snapshot date: August 2026
+
+For live metrics, use Google Scholar: https://scholar.google.com/citations?user=y7Ai3KcAAAAJ&hl=en
+
+## Source pages
+
+- Career: https://muhammadbinsaif.github.io/career/
+- Publications: https://muhammadbinsaif.github.io/publications/
+- Research software: https://muhammadbinsaif.github.io/software/
+- Funding and technical profile: https://muhammadbinsaif.github.io/funding/
+- Academic news: https://muhammadbinsaif.github.io/news/
+- Research articles: https://muhammadbinsaif.github.io/articles/
